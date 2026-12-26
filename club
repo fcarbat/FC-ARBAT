@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФК «Авангард» | Официальный сайт</title>
+    <link rel="stylesheet" href="club.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="club.html" class="logo">ФК <span>АВАНГАРД</span></a>
+            <nav>
+                <a href="club.html" class="active">Главная</a>
+                <a href="team.html">Состав и Legends</a>
+                <a href="#tickets" class="btn-small">Билеты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">Сезон 2026 / 2027 • Премьер-лига</span>
+                <h1>Одна команда. Один город. Одна цель.</h1>
+                <p>Официальный портал футбольного клуба «Авангард». Расписание ближайших матчей, билеты на домашний стадион и зал славы великих игроков.</p>
+                <div class="hero-buttons">
+                    <a href="#matches" class="btn-primary">Ближайшие матчи</a>
+                    <a href="team.html#legends" class="btn-secondary">Зал славы Legends</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="matches" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Календарь матчей</h2>
+                <p>Поддержи команду на трибунах домашней арены</p>
+            </div>
+
+            <div class="matches-list">
+                <div class="match-card">
+                    <div class="match-date">
+                        <strong>30 ДЕК</strong>
+                        <span>19:30 • Чемпионат</span>
+                    </div>
+                    <div class="match-teams">
+                        <span class="team home">ФК Авангард</span>
+                        <span class="vs">VS</span>
+                        <span class="team">Динамо-Сити</span>
+                    </div>
+                    <div class="match-action">
+                        <a href="#tickets" class="btn-primary btn-sm">Купить билет</a>
+                    </div>
+                </div>
+
+                <div class="match-card">
+                    <div class="match-date">
+                        <strong>08 ЯНВ</strong>
+                        <span>17:00 • Кубок</span>
+                    </div>
+                    <div class="match-teams">
+                        <span class="team">Спартак-Юг</span>
+                        <span class="vs">VS</span>
+                        <span class="team home">ФК Авангард</span>
+                    </div>
+                    <div class="match-action">
+                        <span class="away-tag">Гостевой матч</span>
+                    </div>
+                </div>
+
+                <div class="match-card">
+                    <div class="match-date">
+                        <strong>15 ЯНВ</strong>
+                        <span>20:00 • Чемпионат</span>
+                    </div>
+                    <div class="match-teams">
+                        <span class="team home">ФК Авангард</span>
+                        <span class="vs">VS</span>
+                        <span class="team">Торпедо</span>
+                    </div>
+                    <div class="match-action">
+                        <a href="#tickets" class="btn-primary btn-sm">Купить билет</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-darker">
+        <div class="container">
+            <div class="section-header">
+                <h2>Клубные достижения</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>4×</h3>
+                    <p>Чемпион страны</p>
+                </div>
+                <div class="stat-box">
+                    <h3>6×</h3>
+                    <p>Обладатель Кубка</p>
+                </div>
+                <div class="stat-box">
+                    <h3>35 000</h3>
+                    <p>Вместимость «Авангард Арены»</p>
+                </div>
+                <div class="stat-box">
+                    <h3>1954</h3>
+                    <p>Год основания клуба</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tickets" class="section">
+        <div class="container">
+            <div class="cta-banner">
+                <h2>Абонементы на второй круг сезона</h2>
+                <p>Забронируй постоянное место на фанатском или центральном секторе со скидкой 25%.</p>
+                <form class="ticket-form" onsubmit="event.preventDefault(); alert('Бронь оформлена! Билетный отдел свяжется с вами.');">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Телефон или Telegram" required>
+                    <button type="submit" class="btn-primary">Забронировать</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 ФК «Авангард». Все права защищены.</p>
+            <a href="team.html">Перейти к составу и разделу Legends →</a>
+        </div>
+    </footer>
+</body>
+</html>
